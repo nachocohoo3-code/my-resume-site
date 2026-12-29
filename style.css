@@ -2305,3 +2305,7 @@ img {
 .coursework h3{font:500 1.8rem var(--serif)}
 @media(max-width:800px){.rv,.coursework{grid-template-columns:1fr}}
 .rv .tag-row span{color:var(--paper);border-color:var(--line-light)}
+.rv-gallery{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.rv-gallery img{display:block;width:100%;height:auto}
+.rv-gallery figcaption{margin-top:8px;font-size:.85rem}
+@media(max-width:800px){.rv-gallery{grid-template-columns:1fr}}
