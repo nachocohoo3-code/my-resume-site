@@ -2320,3 +2320,5 @@ img {
 .work-index a:hover,.work-index a:focus-visible{background:var(--paper2)}
 @media(max-width:800px){.work-index a{grid-template-columns:1fr auto}.work-index span{grid-row:2}}
 .work-page .site-header{background:var(--ink)}
+.rv-gallery.rv-three figure:first-child{grid-column:1/-1}
+.rv-gallery.rv-three figure:last-child{grid-column:auto}
